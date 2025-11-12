@@ -30,7 +30,7 @@
     "@arcjet/decorate": "1.0.0-beta.13",
     "@arcjet/env": "1.0.0-beta.13",
     "@arcjet/ip": "1.0.0-beta.13",
-    "@arcjet/next": "1.0.0-beta.13",
+    "@arcjet/next": "1.0.0-beta.15",
     "@fontsource-variable/figtree": "5.2.10",
     "@fontsource/ibm-plex-mono": "5.2.7",
     "@hookform/resolvers": "5.2.2",
