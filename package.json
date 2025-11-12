@@ -27,7 +27,7 @@
     "test:run": "playwright test"
   },
   "dependencies": {
-    "@arcjet/decorate": "1.0.0-beta.13",
+    "@arcjet/decorate": "1.0.0-beta.15",
     "@arcjet/env": "1.0.0-beta.13",
     "@arcjet/ip": "1.0.0-beta.13",
     "@arcjet/next": "1.0.0-beta.13",
